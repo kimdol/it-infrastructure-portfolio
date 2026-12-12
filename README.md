@@ -24,6 +24,13 @@ flowchart LR
 | [06 · 회로 시뮬레이션·CAD](06-circuit-simulation-and-cad/README.md) | SPICE 회로, 콘덴서 스윕, DXF 도면 |
 | [07 · 프로그래밍 기초](07-programming-foundations/README.md) | C 배열, C++ 파일 입출력, MFC 타이머, HTML·CSS |
 
+## 실습 미리보기
+
+[<img src="01-networking/images/vlan-and-trunk-topology.png" alt="VLAN과 트렁크 토폴로지" width="49%">](01-networking/README.md#실습-이미지)
+[<img src="06-circuit-simulation-and-cad/images/rc-step-waveform.png" alt="ngspice RC 계단 응답" width="49%">](06-circuit-simulation-and-cad/README.md#실습-이미지)
+
+각 분야 README의 **실습 이미지**에서 토폴로지, 실행 결과, 계산 그래프를 볼 수 있습니다.
+
 ## 대표 결과
 
 - EIGRP 대역폭과 variance 설정을 변경하고 라우팅 표와 연결 진단을 기록했습니다. [라우팅 실습](01-networking/routing-and-segmentation.md)
