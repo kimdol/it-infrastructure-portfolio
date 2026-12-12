@@ -1,0 +1,7 @@
+RC step response with synthetic component values
+VINPUT input 0 PULSE(0 1 1u 1n 1n 10m 20m)
+R1 input output 1k
+C1 output 0 1u
+.TRAN 10u 6m 0 10u
+.PRINT TRAN V(input) V(output)
+.END
