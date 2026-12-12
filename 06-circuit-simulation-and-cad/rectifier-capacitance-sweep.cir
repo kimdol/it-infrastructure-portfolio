@@ -1,0 +1,13 @@
+Half-wave rectifier capacitance sweep - PSpice coursework
+* The coursework topology, source amplitude and sweep values are retained.
+* A generic silicon diode model makes the file independent of local libraries.
+V_V1 in 0 SIN(0 30 1k)
+D_D1 in out D_LAB
+R_R1 out 0 1k
+C_C1 out 0 {Cvar}
+.PARAM Cvar=1u
+.MODEL D_LAB D(IS=2n N=1.8)
+.TRAN 0 3m 0 0.3u
+.STEP PARAM Cvar LIST 1u 2u 5u
+.PROBE
+.END
