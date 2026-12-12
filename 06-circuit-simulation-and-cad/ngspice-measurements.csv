@@ -1,0 +1,12 @@
+circuit,capacitance_uf,measurement,volts
+rc-step,1,output_at_1ms,6.32120e-01
+rc-step,1,output_at_5ms,9.93262e-01
+rectifier,1,output_max,2.92306e+01
+rectifier,1,output_min,1.30113e+01
+rectifier,1,output_ripple,1.62193e+01
+rectifier,2,output_max,2.92276e+01
+rectifier,2,output_min,1.90795e+01
+rectifier,2,output_ripple,1.01481e+01
+rectifier,5,output_max,2.92169e+01
+rectifier,5,output_min,2.44160e+01
+rectifier,5,output_ripple,4.80092e+00
