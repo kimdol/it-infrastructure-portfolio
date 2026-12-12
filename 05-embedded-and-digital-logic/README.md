@@ -25,3 +25,11 @@ UART의 송수신 속도는 클록과 레지스터 값에 따라 달라집니다
 UBRR 103에서 약 **9615.38 bps**, UBRR 8에서 약 **111111.11 bps**를 구했습니다. 타이머 분주 64에서 한 틱은 **4 μs**입니다. [타이밍 계산](interfaces-and-timing.md)
 
 Yosys에서 전가산기 입력 조합 8개를 실행해 합과 올림을 기록했습니다. [진리표](full-adder-truth-table.csv)
+
+## 실습 이미지
+
+![Yosys 전가산기 입력 8개의 합과 올림](images/full-adder-results.png)
+
+- [AVR UART와 타이머 계산 결과](images/avr-timing-results.png) · 송신·에코 속도, 타이머 틱과 거리
+- [Arduino LCD 입력 흐름](images/arduino-lcd-flow.png) · 시리얼 수신과 I²C 표시
+- [Quartus 스톱워치 블록도](images/quartus-stopwatch-blocks.png) · 분주, 시간 카운터, 7세그먼트 출력
